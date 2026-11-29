@@ -437,7 +437,10 @@ html[data-snowmobile-theme="dark"] .snowmobile-home-layout .snowmobile-online .g
     color: var(--sm-muted) !important;
 }
 
-html[data-snowmobile-theme="dark"] .snowmobile-home-layout .snowmobile-recent-meta .snowmobile-recent-last-read,
+html[data-snowmobile-theme="dark"] .snowmobile-home-layout .snowmobile-recent-meta .snowmobile-recent-last-read {
+    color: var(--sm-link) !important;
+}
+
 html[data-snowmobile-theme="dark"] .snowmobile-home-layout .snowmobile-recent-meta .snowmobile-latest-post {
     background: var(--sm-control);
     border-color: var(--sm-border);
@@ -448,6 +451,10 @@ html[data-snowmobile-theme="dark"] .snowmobile-home-layout .snowmobile-recent-me
 html[data-snowmobile-theme="dark"] .snowmobile-home-layout .snowmobile-recent-meta .snowmobile-recent-last-read.has-unread::before {
     background: var(--sm-control);
     border-color: var(--sm-border);
+}
+
+html[data-snowmobile-theme="dark"] .snowmobile-home-layout .snowmobile-recent-meta .snowmobile-recent-last-read:active::before {
+    background: var(--sm-border);
 }
 
 html[data-snowmobile-theme="dark"] .snowmobile-home-layout .snowmobile-recent-meta .snowmobile-recent-last-read.has-unread > span::before {
