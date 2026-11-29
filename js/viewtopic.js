@@ -280,10 +280,15 @@
         });
       }
 
-      const countText = [...posterInfo.querySelectorAll(":scope > .report_conditions:not(.post_date_portrait)")]
-        .map((element) => element.textContent)
-        .join(" ");
-      const countMatch = countText.match(/Posts:\s*([\d,]+)/i);
+      const statsText = [...posterInfo.querySelectorAll(":scope > .report_conditions:not(.post_date_portrait)")]
+        .map((element) => {
+          const copy = element.cloneNode(true);
+          copy.querySelectorAll("br").forEach((lineBreak) => lineBreak.replaceWith("\n"));
+          return copy.textContent;
+        })
+        .join("\n");
+      const countMatch = statsText.match(/Posts:\s*([\d,]+)/i);
+      const locationMatch = statsText.match(/Location:\s*([^\n]+)/i);
       const details = document.createElement("div");
       details.className = "snowmobile-author-details";
       let postCount = "";
@@ -291,6 +296,7 @@
         const count = Number(countMatch[1].replaceAll(",", ""));
         postCount = `${count.toLocaleString()} ${count === 1 ? "post" : "posts"}`;
       }
+      const location = locationMatch?.[1].trim() || "";
 
       const author = document.createElement("div");
       author.className = "snowmobile-author";
@@ -324,7 +330,7 @@
       }
 
       if (memberBadge) nameLine.append(memberBadge);
-      if (postCount) details.append(document.createTextNode(postCount));
+      details.textContent = [postCount, location].filter(Boolean).join(" · ");
       if (details.hasChildNodes()) author.append(details);
 
       const originalDate = [...posterInfo.querySelectorAll(".post_date_portrait, .post_date_landscape")]

@@ -1,6 +1,7 @@
 # TODO
 
 - [x] First page, dark mode: "Last read" design is off. it has a square around the rounded button. The square around the button has the same color.
+- [x] Posts: Display the posters post count and location
 - [ ] Header: search with Google using `site:snowheads.com` instead of the internal Snowheads search.
 - [x] Dark mode with a toggle (persist the choice; default to system preference).
 - [x] Alternating background colors on posts, recent posts, topic lists, and forum lists.

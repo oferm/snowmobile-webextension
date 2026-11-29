@@ -102,6 +102,12 @@
 .post_date_portrait {
     background-color: inherit;
 }
+.snowmobile-author-details {
+    color: #59636f;
+    font-size: 12px;
+    line-height: 1.3;
+    margin-top: 3px;
+}
 .postbody {
     font-size: 1em;
     line-height: 1.5;
@@ -332,7 +338,7 @@
     }
 
     #pagebody .forumline .poster_info.snowmobile-enhanced .snowmobile-author-details {
-        display: none !important;
+        display: block !important;
     }
 
     #pagebody .forumline .poster_info.snowmobile-enhanced .post_date_portrait {
@@ -817,9 +823,12 @@ html[data-snowmobile-theme="dark"] #pagebody .forumline > tbody > tr:has(.post_r
 }
 
 html[data-snowmobile-theme="dark"] #pagebody .forumline .message_cell .postbody,
-html[data-snowmobile-theme="dark"] #pagebody .forumline .snowmobile-author-name,
-html[data-snowmobile-theme="dark"] #pagebody .forumline .snowmobile-author-details {
+html[data-snowmobile-theme="dark"] #pagebody .forumline .snowmobile-author-name {
     color: var(--sm-text) !important;
+}
+
+html[data-snowmobile-theme="dark"] #pagebody .forumline .snowmobile-author-details {
+    color: var(--sm-muted) !important;
 }
 
 html[data-snowmobile-theme="dark"] #pagebody .forumline .poster_info.snowmobile-enhanced {
