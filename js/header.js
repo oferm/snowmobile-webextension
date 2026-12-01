@@ -2,7 +2,7 @@
   "use strict";
 
   const LOGIN_HREF = "/ski-forum/login.php";
-  const SEARCH_HREF = "/ski-forum/search.php";
+  const SEARCH_HREF = "https://www.google.com/search?q=site%3Asnowheads.com";
 
   function topLevel(element) {
     let node = element;
@@ -85,8 +85,8 @@
 
     const searchLink = anchor(SEARCH_HREF, "Search");
     searchLink.classList.add("snowmobile-icon-control", "snowmobile-search-control");
-    searchLink.setAttribute("aria-label", "Search");
-    searchLink.title = "Search";
+    searchLink.setAttribute("aria-label", "Search Snowheads with Google");
+    searchLink.title = "Search Snowheads with Google";
 
     if (loggedIn) {
       const linksIn = (id) => [...(document.querySelector(`#${id}`)?.querySelectorAll("a[href]") || [])];
