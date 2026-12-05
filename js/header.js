@@ -2,7 +2,11 @@
   "use strict";
 
   const LOGIN_HREF = "/ski-forum/login.php";
-  const SEARCH_HREF = "https://www.google.com/search?q=site%3Asnowheads.com";
+
+  function searchUrl(query) {
+    const params = new URLSearchParams({ q: `site:snowheads.com ${query}`.trim() });
+    return `https://www.google.com/search?${params}`;
+  }
 
   function topLevel(element) {
     let node = element;
@@ -83,10 +87,57 @@
     const accountLink = document.querySelector("#menu_container a[href*='payments.php'], #topCorner a[href*='payments.php']");
     const loggedIn = Boolean(accountLink);
 
-    const searchLink = anchor(SEARCH_HREF, "Search");
+    const searchLink = anchor(searchUrl(""), "Search");
     searchLink.classList.add("snowmobile-icon-control", "snowmobile-search-control");
     searchLink.setAttribute("aria-label", "Search Snowheads with Google");
     searchLink.title = "Search Snowheads with Google";
+    searchLink.setAttribute("aria-controls", "snowmobile-search");
+    searchLink.setAttribute("aria-expanded", "false");
+
+    const searchField = document.createElement("div");
+    searchField.className = "snowmobile-search";
+    searchField.id = "snowmobile-search";
+    searchField.setAttribute("role", "search");
+    searchField.hidden = true;
+    const searchInput = document.createElement("input");
+    searchInput.className = "snowmobile-search-input";
+    searchInput.type = "search";
+    searchInput.enterKeyHint = "search";
+    searchInput.autocomplete = "off";
+    searchInput.placeholder = "Search Snowheads";
+    searchInput.setAttribute("aria-label", "Search Snowheads with Google");
+    const searchClose = document.createElement("button");
+    searchClose.className = "snowmobile-search-close";
+    searchClose.type = "button";
+    searchClose.setAttribute("aria-label", "Close search");
+    searchClose.title = "Close search";
+    searchField.append(searchInput, searchClose);
+
+    const openSearch = () => {
+      searchField.hidden = false;
+      searchLink.setAttribute("aria-expanded", "true");
+      toolbar.classList.add("snowmobile-searching");
+      searchInput.focus();
+    };
+    const closeSearch = () => {
+      searchField.hidden = true;
+      searchLink.setAttribute("aria-expanded", "false");
+      toolbar.classList.remove("snowmobile-searching");
+      searchInput.value = "";
+    };
+
+    searchLink.addEventListener("click", (event) => {
+      event.preventDefault();
+      openSearch();
+    });
+    searchClose.addEventListener("click", closeSearch);
+    searchInput.addEventListener("keydown", (event) => {
+      if (event.key !== "Enter") return;
+      event.preventDefault();
+      const query = searchInput.value.trim();
+      if (!query) return;
+      window.location.assign(searchUrl(query));
+    });
 
     if (loggedIn) {
       const linksIn = (id) => [...(document.querySelector(`#${id}`)?.querySelectorAll("a[href]") || [])];
@@ -134,6 +185,7 @@
     toolbar.prepend(searchLink);
     toolbar.insertBefore(menuButton, toolbar.firstChild);
     toolbar.append(menu);
+    document.body.append(searchField);
 
     menuButton.addEventListener("click", () => {
       const opening = menu.hidden;
@@ -146,11 +198,20 @@
     });
     document.addEventListener("pointerdown", (event) => {
       if (!toolbar.contains(event.target) && !menu.hidden) closeMenu();
+      if (!searchField.contains(event.target) && event.target !== searchLink && !searchField.hidden) {
+        closeSearch();
+      }
     });
     document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape" && !menu.hidden) {
-        closeMenu();
-        menuButton.focus();
+      if (event.key === "Escape") {
+        if (!menu.hidden) {
+          closeMenu();
+          menuButton.focus();
+        }
+        if (!searchField.hidden) {
+          closeSearch();
+          searchLink.focus();
+        }
       }
     });
 

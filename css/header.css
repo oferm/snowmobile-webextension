@@ -202,6 +202,94 @@
         width: 8px;
     }
 
+    .snowmobile-search {
+        align-items: center;
+        background: #173b59;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        box-sizing: border-box;
+        display: flex;
+        gap: 8px;
+        left: 0;
+        padding: 4px 12px 4px env(safe-area-inset-left);
+        padding-top: calc(4px + env(safe-area-inset-top));
+        position: fixed;
+        right: 0;
+        top: 0;
+        z-index: 15000;
+    }
+
+    .snowmobile-search[hidden] {
+        display: none !important;
+    }
+
+    .snowmobile-search-input {
+        appearance: none;
+        background: #fff;
+        border: 0;
+        border-radius: 10px;
+        box-sizing: border-box;
+        color: #173b59;
+        flex: 1;
+        font: inherit;
+        font-size: 16px;
+        height: 40px;
+        min-width: 0;
+        padding: 0 14px;
+    }
+
+    .snowmobile-search-input::placeholder {
+        color: #687582;
+    }
+
+    .snowmobile-search-input:focus {
+        outline: 2px solid #7fb6d9;
+        outline-offset: 1px;
+    }
+
+    .snowmobile-search-input::-webkit-search-cancel-button {
+        appearance: none;
+        -webkit-appearance: none;
+        display: none;
+    }
+
+    .snowmobile-search-close {
+        align-items: center;
+        appearance: none;
+        background: #244d6d;
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        border-radius: 10px;
+        box-sizing: border-box;
+        cursor: pointer;
+        display: flex;
+        flex: 0 0 auto;
+        font: inherit;
+        height: 40px;
+        justify-content: center;
+        margin: 0 !important;
+        position: relative;
+        width: 40px;
+    }
+
+    .snowmobile-search-close:active {
+        background: #416483;
+    }
+
+    .snowmobile-search-close::before,
+    .snowmobile-search-close::after {
+        background: #fff;
+        content: "";
+        height: 2px;
+        left: 50%;
+        position: absolute;
+        top: 50%;
+        transform: translate(-50%, -50%) rotate(45deg);
+        width: 16px;
+    }
+
+    .snowmobile-search-close::after {
+        transform: translate(-50%, -50%) rotate(-45deg);
+    }
+
     .snowmobile-toolbar .snowmobile-messages-control::before {
         border: 2px solid #fff;
         border-radius: 5px;
@@ -459,6 +547,24 @@ html[data-snowmobile-theme="dark"] body :is(.forumline, .bodyline) {
 
     html[data-snowmobile-theme="dark"] .snowmobile-toolbar .snowmobile-icon-control {
         background-color: #263b4b !important;
+        border-color: #526574;
+    }
+
+    html[data-snowmobile-theme="dark"] .snowmobile-search {
+        background: #111c25;
+        border-color: #34424f;
+    }
+
+    html[data-snowmobile-theme="dark"] .snowmobile-search-input::placeholder {
+        color: var(--sm-muted);
+    }
+
+    html[data-snowmobile-theme="dark"] .snowmobile-search-input:focus {
+        outline-color: var(--sm-accent);
+    }
+
+    html[data-snowmobile-theme="dark"] .snowmobile-search-close {
+        background: #263b4b;
         border-color: #526574;
     }
 
