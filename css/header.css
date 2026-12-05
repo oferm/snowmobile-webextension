@@ -252,6 +252,7 @@
         display: none;
     }
 
+    .snowmobile-search-go,
     .snowmobile-search-close {
         align-items: center;
         appearance: none;
@@ -270,8 +271,32 @@
         width: 40px;
     }
 
+    .snowmobile-search-go:active,
     .snowmobile-search-close:active {
         background: #416483;
+    }
+
+    .snowmobile-search-go::before {
+        border: 2px solid #fff;
+        border-radius: 50%;
+        content: "";
+        height: 11px;
+        left: calc(50% - 2px);
+        position: absolute;
+        top: calc(50% - 2px);
+        width: 11px;
+    }
+
+    .snowmobile-search-go::after {
+        background: #fff;
+        border-radius: 2px;
+        content: "";
+        height: 2px;
+        left: calc(50% + 5px);
+        position: absolute;
+        top: calc(50% + 5px);
+        transform: rotate(45deg);
+        width: 7px;
     }
 
     .snowmobile-search-close::before,
@@ -563,11 +588,11 @@ html[data-snowmobile-theme="dark"] body :is(.forumline, .bodyline) {
         outline-color: var(--sm-accent);
     }
 
+    html[data-snowmobile-theme="dark"] .snowmobile-search-go,
     html[data-snowmobile-theme="dark"] .snowmobile-search-close {
         background: #263b4b;
         border-color: #526574;
     }
-
     html[data-snowmobile-theme="dark"] .snowmobile-quick-navigation {
         background: var(--sm-surface-alt);
     }

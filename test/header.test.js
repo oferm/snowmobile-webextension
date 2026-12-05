@@ -80,6 +80,10 @@ function findClass(node, name) {
   return null;
 }
 
+function pressButton(button) {
+  button.listeners.click({ preventDefault() {} });
+}
+
 function keyEnter(input, value) {
   input.value = value;
   input.listeners.keydown({ key: "Enter", preventDefault() {} });
@@ -101,9 +105,27 @@ test("search button opens a field and Enter navigates to Google scoped to snowhe
   assert.deepEqual(assigned, ["https://www.google.com/search?q=site%3Asnowheads.com+board+tuning"]);
 });
 
-test("empty search query does not navigate", () => {
+test("submit button navigates like Enter and empty queries stay put", () => {
   const { assigned, body } = bootHeader();
   const searchField = body.children.find((el) => el.className === "snowmobile-search");
-  keyEnter(searchField.children[0], "   ");
+  const searchInput = searchField.children[0];
+  const searchGo = findClass(body, "snowmobile-search-go");
+  const searchClose = findClass(body, "snowmobile-search-close");
+
+  pressButton(findClass(body, "snowmobile-search-control"));
+  assert.equal(searchField.hidden, false);
+
+  keyEnter(searchInput, "   ");
   assert.deepEqual(assigned, []);
+
+  pressButton(searchGo);
+  assert.deepEqual(assigned, []);
+
+  searchInput.value = "avalanche";
+  pressButton(searchGo);
+  assert.deepEqual(assigned, ["https://www.google.com/search?q=site%3Asnowheads.com+avalanche"]);
+
+  pressButton(searchClose);
+  assert.equal(searchField.hidden, true);
+  assert.equal(searchInput.value, "");
 });

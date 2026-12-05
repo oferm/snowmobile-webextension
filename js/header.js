@@ -106,12 +106,17 @@
     searchInput.autocomplete = "off";
     searchInput.placeholder = "Search Snowheads";
     searchInput.setAttribute("aria-label", "Search Snowheads with Google");
+    const searchGo = document.createElement("button");
+    searchGo.className = "snowmobile-search-go";
+    searchGo.type = "button";
+    searchGo.setAttribute("aria-label", "Search");
+    searchGo.title = "Search";
     const searchClose = document.createElement("button");
     searchClose.className = "snowmobile-search-close";
     searchClose.type = "button";
     searchClose.setAttribute("aria-label", "Close search");
     searchClose.title = "Close search";
-    searchField.append(searchInput, searchClose);
+    searchField.append(searchInput, searchGo, searchClose);
 
     const openSearch = () => {
       searchField.hidden = false;
@@ -126,17 +131,25 @@
       searchInput.value = "";
     };
 
+    const submitSearch = () => {
+      const query = searchInput.value.trim();
+      if (!query) {
+        searchInput.focus();
+        return;
+      }
+      window.location.assign(searchUrl(query));
+    };
+
     searchLink.addEventListener("click", (event) => {
       event.preventDefault();
       openSearch();
     });
+    searchGo.addEventListener("click", submitSearch);
     searchClose.addEventListener("click", closeSearch);
     searchInput.addEventListener("keydown", (event) => {
       if (event.key !== "Enter") return;
       event.preventDefault();
-      const query = searchInput.value.trim();
-      if (!query) return;
-      window.location.assign(searchUrl(query));
+      submitSearch();
     });
 
     if (loggedIn) {
