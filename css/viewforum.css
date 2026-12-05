@@ -88,7 +88,7 @@ body .forumline tr.snowmobile-topic-row > td:nth-child(n + 3) {
 }
 
 body .forumline tr.snowmobile-topic-row > td:nth-child(2) {
-    padding: 8px 10px 7px 12px;
+    padding: 1px 8px 1px 10px;
 }
 
 body .forumline .snowmobile-topic-row .topictitle {
@@ -107,7 +107,7 @@ body .forumline .snowmobile-topic-row .topictitle > a {
     display: flex;
     flex: 1 1 auto;
     min-width: 0;
-    min-height: 44px;
+    min-height: 32px;
     text-decoration: none;
 }
 
@@ -161,8 +161,8 @@ body .forumline .snowmobile-topic-row .snowmobile-topic-meta {
     gap: 0;
     line-height: 1.35;
     margin-top: 0;
-    min-height: 44px;
-    padding-right: 46px;
+    min-height: 34px;
+    padding-right: 42px;
     position: relative;
 }
 
@@ -229,18 +229,20 @@ body .forumline .snowmobile-topic-row .page_links {
     width: 100%;
 }
 
-body .forumline .snowmobile-topic-row .page_links a {
+body .forumline .snowmobile-topic-row .page_links:not(.snowmobile-topic-page-strip) a {
     align-items: center;
-    background: #F2F6F8;
-    border: 1px solid #E4EAED;
-    border-radius: 6px;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0;
     box-sizing: border-box;
-    color: #536A78;
+    color: #075A83;
     display: inline-flex;
-    font-size: 13px !important;
+    font-size: 12px !important;
+    flex: 0 0 32px;
+    height: 32px;
     justify-content: center;
-    margin-right: 3px;
-    min-height: 44px;
+    margin: 0 4px 0 0;
+    min-height: 32px;
     min-width: 32px;
     text-decoration: none;
 }
@@ -270,7 +272,7 @@ body .nav a[href*="start="] {
     display: inline-flex;
     font-size: 13px;
     justify-content: center;
-    min-height: 44px;
+    min-height: 36px;
     min-width: 32px;
     padding: 0 3px;
 }
@@ -351,41 +353,41 @@ body .forumline > tbody > tr:first-child .head_content > a {
     width: max-content;
 }
 
-/* Keep the type badge on its own short line so titles can use the full card width. */
+/* Keep the type badge beside the title to reduce card height. */
 body .forumline .snowmobile-topic-heading {
-    align-items: stretch !important;
+    align-items: center !important;
     display: flex !important;
-    flex-direction: column;
-    gap: 0;
+    flex-direction: row;
+    gap: 6px;
     width: 100%;
 }
 
 body .forumline .snowmobile-topic-heading > .topic_type_alert,
 body .forumline .snowmobile-topic-heading > .topic_type_sticky {
-    align-self: flex-start;
-    margin: 0 0 2px !important;
-    min-height: 20px;
-    padding: 0 7px;
+    align-self: center;
+    margin: 0 !important;
+    min-height: 19px;
+    padding: 0 6px;
 }
 
 body .forumline .snowmobile-topic-heading > a.topictitle {
     align-items: center;
-    flex: 0 0 auto;
+    flex: 1 1 auto;
     line-height: 1.25;
-    min-height: 44px;
-    width: 100%;
+    min-height: 32px;
+    width: auto;
 }
 
-/* Simplify the topic-page row while retaining 44px hit areas around small pills. */
+/* Keep topic-page links compact with one button surface around each number. */
 body .forumline .snowmobile-topic-row .snowmobile-topic-page-strip {
     align-items: center;
     background: transparent !important;
     border: 0 !important;
     display: flex;
     flex-wrap: nowrap;
-    gap: 0;
+    gap: 4px;
     margin: 0;
-    min-height: 44px;
+    min-height: 28px;
     opacity: 1 !important;
     overflow-x: auto;
     padding: 0 !important;
@@ -403,32 +405,33 @@ body .forumline .snowmobile-topic-page-strip:empty {
 
 body .forumline .snowmobile-topic-page-strip > .snowmobile-page-link {
     align-items: center;
-    background: transparent !important;
-    border: 0 !important;
+    background: #F2F6F8 !important;
+    border: 1px solid #E4EAED !important;
+    border-radius: 7px;
     box-sizing: border-box;
     display: inline-flex;
-    flex: 0 0 44px;
-    height: 44px;
+    flex: 0 0 28px;
+    height: 28px;
     justify-content: center;
     margin: 0;
-    min-height: 44px;
-    min-width: 44px;
+    min-height: 28px;
+    min-width: 28px;
     padding: 0;
     text-decoration: none;
 }
 
 body .forumline .snowmobile-topic-page-strip > .snowmobile-page-link > span {
     align-items: center;
-    background: #F2F6F8;
-    border: 1px solid #E4EAED;
-    border-radius: 7px;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0;
     box-sizing: border-box;
     color: #536A78 !important;
     display: flex !important;
     font-size: 12px !important;
-    height: 27px;
+    height: auto;
     justify-content: center;
-    min-width: 27px;
+    min-width: 0;
     padding: 0 !important;
     line-height: 1;
     position: relative;
@@ -461,7 +464,7 @@ body .snowmobile-page-strip {
     gap: 0;
     justify-content: flex-end;
     margin: 0;
-    min-height: 44px;
+    min-height: 36px;
     padding: 0;
     white-space: normal !important;
     width: 100%;
@@ -473,12 +476,19 @@ body .snowmobile-page-strip > .snowmobile-page-link {
     box-sizing: border-box;
     display: inline-flex;
     flex: 0 0 36px;
-    height: 44px;
+    height: 36px;
     justify-content: center;
-    min-height: 44px;
+    min-height: 36px;
     min-width: 36px;
     position: relative;
     text-decoration: none;
+}
+
+body .snowmobile-page-strip > .snowmobile-page-link {
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0;
+    padding: 0;
 }
 
 body .snowmobile-page-strip > .snowmobile-page-current {
@@ -498,7 +508,7 @@ body .snowmobile-page-strip > .snowmobile-page-link::before {
     border: 1px solid #DFE6EA;
     border-radius: 8px;
     content: "";
-    inset: 7px;
+    inset: 4px;
     position: absolute;
     z-index: 0;
 }
@@ -609,12 +619,17 @@ html[data-snowmobile-theme="dark"] body .snowmobile-page-strip {
 }
 
 html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .snowmobile-latest-post,
-html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .page_links a,
-html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-page-strip > .snowmobile-page-link > span,
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-page-strip > .snowmobile-page-link,
 html[data-snowmobile-theme="dark"] body .snowmobile-page-strip > .snowmobile-page-link::before,
-html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-page-strip > .snowmobile-page-link > span {
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-page-strip > .snowmobile-page-link {
     background: var(--sm-control) !important;
     border-color: var(--sm-border) !important;
+    color: var(--sm-link) !important;
+}
+
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .page_links:not(.snowmobile-topic-page-strip) a {
+    background: transparent !important;
+    border: 0 !important;
     color: var(--sm-link) !important;
 }
 
@@ -634,6 +649,8 @@ html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .snowmo
 
 html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .snowmobile-topic-page-strip .page_num,
 html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .snowmobile-topic-page-strip > .snowmobile-page-link > span {
+    background: transparent !important;
+    border: 0 !important;
     color: var(--sm-link) !important;
 }
 
@@ -663,6 +680,11 @@ html[data-snowmobile-theme="dark"] body a[href*="mark=topics"] {
 
 html[data-snowmobile-theme="dark"] body .snowmobile-page-strip > .snowmobile-page-link > span {
     color: var(--sm-link) !important;
+}
+
+html[data-snowmobile-theme="dark"] body .nav .snowmobile-page-strip > a.snowmobile-page-link[href*="start="] {
+    background: transparent !important;
+    border: 0 !important;
 }
 
 html[data-snowmobile-theme="dark"] body a[href*="mark=topics"] {
