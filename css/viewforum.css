@@ -5,7 +5,7 @@ body {
     color: #263442;
 }
 
-body > div:nth-last-of-type(3) .forumline {
+body .forumline {
     border: 0 !important;
     box-shadow: none !important;
     display: flex;
@@ -14,40 +14,40 @@ body > div:nth-last-of-type(3) .forumline {
     padding: 0 5px;
 }
 
-body > div:nth-last-of-type(3) .forumline tr {
+body .forumline tr {
     display: flex;
     flex-wrap: wrap;
     padding-top: 5px;
 }
 
-body > div:nth-last-of-type(3) .forumline .gensmall {
+body .forumline .gensmall {
     display: none;
 }
 
-body > div:nth-last-of-type(3) .forumline tr:first-child th:nth-child(n + 2) {
+body .forumline tr:first-child th:nth-child(n + 2) {
     display: none;
 }
 
-body > div:nth-last-of-type(3) .forumline th.thCornerL {
+body .forumline th.thCornerL {
     border-width: 0;
 }
 
 
 
-body > div:nth-last-of-type(3) .nav {
+body .nav {
     display: flex;
     flex-direction: column;
 }
 
-body > div:nth-last-of-type(3) .forumline tr:nth-child(n + 2) td:first-child {
+body .forumline tr:nth-child(n + 2) td:first-child {
     display: none;
 }
-body > div:nth-last-of-type(3) table:nth-child(3) tr:nth-child(2) td:first-child {
+body .forumline tr:nth-child(2) td:first-child {
     display: none;
 }
 
 /* Turn each legacy topic row into a readable, touch-friendly mobile card. */
-body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-row {
+body .forumline tr.snowmobile-topic-row {
     background: #fff;
     border: 1px solid #E0E7EC;
     border-left: 3px solid #C7DCE7;
@@ -59,39 +59,39 @@ body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-row {
     padding: 0;
 }
 
-body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-alert {
+body .forumline tr.snowmobile-topic-alert {
     border-left-color: #D39A29;
 }
 
-body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-sticky {
+body .forumline tr.snowmobile-topic-sticky {
     border-left-color: #7286B6;
 }
 
-body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-row > td {
+body .forumline tr.snowmobile-topic-row > td {
     background: #fff !important;
     box-sizing: border-box;
     display: block !important;
     width: 100% !important;
 }
 
-body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-row.snowmobile-topic-alt {
+body .forumline tr.snowmobile-topic-row.snowmobile-topic-alt {
     background: #eef3f7;
 }
 
-body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-row.snowmobile-topic-alt > td {
+body .forumline tr.snowmobile-topic-row.snowmobile-topic-alt > td {
     background: #eef3f7 !important;
 }
 
-body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-row > td:first-child,
-body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-row > td:nth-child(n + 3) {
+body .forumline tr.snowmobile-topic-row > td:first-child,
+body .forumline tr.snowmobile-topic-row > td:nth-child(n + 3) {
     display: none !important;
 }
 
-body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-row > td:nth-child(2) {
+body .forumline tr.snowmobile-topic-row > td:nth-child(2) {
     padding: 8px 10px 7px 12px;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .topictitle {
+body .forumline .snowmobile-topic-row .topictitle {
     align-items: center;
     display: flex;
     font-size: 15px;
@@ -101,7 +101,7 @@ body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .topictitle {
     min-width: 0;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .topictitle > a {
+body .forumline .snowmobile-topic-row .topictitle > a {
     align-items: center;
     color: #075A83;
     display: flex;
@@ -111,12 +111,12 @@ body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .topictitle > a 
     text-decoration: none;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .topictitle > a:active {
+body .forumline .snowmobile-topic-row .topictitle > a:active {
     color: #043E5C;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .topic_type_alert,
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .topic_type_sticky {
+body .forumline .snowmobile-topic-row .topic_type_alert,
+body .forumline .snowmobile-topic-row .topic_type_sticky {
     align-items: center;
     border-radius: 999px;
     box-sizing: border-box;
@@ -132,27 +132,27 @@ body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .topic_type_stic
     width: auto;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .topic_type_alert {
+body .forumline .snowmobile-topic-row .topic_type_alert {
     background: #FFF3D9;
     color: #78550D;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .topic_type_alert::after {
+body .forumline .snowmobile-topic-row .topic_type_alert::after {
     content: "Alert";
     font-size: 11px;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .topic_type_sticky {
+body .forumline .snowmobile-topic-row .topic_type_sticky {
     background: #EEF1FA;
     color: #4F608F;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .topic_type_sticky::after {
+body .forumline .snowmobile-topic-row .topic_type_sticky::after {
     content: "Pinned";
     font-size: 11px;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .snowmobile-topic-meta {
+body .forumline .snowmobile-topic-row .snowmobile-topic-meta {
     align-items: center;
     color: #626D76;
     display: flex;
@@ -166,22 +166,22 @@ body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .snowmobile-topi
     position: relative;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .snowmobile-topic-author {
+body .forumline .snowmobile-topic-row .snowmobile-topic-author {
     color: #505D66;
     font-weight: 600;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .snowmobile-topic-meta > :not(:first-child):not(.snowmobile-latest-post)::before {
+body .forumline .snowmobile-topic-row .snowmobile-topic-meta > :not(:first-child):not(.snowmobile-latest-post)::before {
     color: #98A3AA;
     content: "·";
     margin: 0 7px;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .snowmobile-latest-post {
+body .forumline .snowmobile-topic-row .snowmobile-latest-post {
     align-items: center;
-    background: #F1F5F7;
-    border: 1px solid #E0E8EC;
-    border-radius: 50%;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
     box-sizing: border-box;
     display: flex;
     height: 44px;
@@ -193,18 +193,31 @@ body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .snowmobile-late
     width: 44px;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .snowmobile-latest-post img {
+body .forumline .snowmobile-topic-row .snowmobile-latest-post img {
     display: none;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .snowmobile-latest-post::before {
-    color: #176D99;
-    content: "↘";
-    font-size: 20px;
-    line-height: 1;
+body .forumline .snowmobile-topic-row .snowmobile-latest-post::before {
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 5 6 6 6-6M6 12l6 6 6-6' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+    background: #176D99;
+    content: "";
+    height: 18px;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 5 6 6 6-6M6 12l6 6 6-6' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+    position: relative;
+    width: 18px;
+    z-index: 1;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .page_links {
+body .forumline .snowmobile-topic-row .snowmobile-latest-post::after {
+    background: #F1F5F7;
+    border: 1px solid #E0E8EC;
+    border-radius: 8px;
+    content: "";
+    inset: 6px;
+    position: absolute;
+}
+
+body .forumline .snowmobile-topic-row .page_links {
     background: transparent !important;
     color: #66747D;
     display: flex;
@@ -216,7 +229,7 @@ body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .page_links {
     width: 100%;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .page_links a {
+body .forumline .snowmobile-topic-row .page_links a {
     align-items: center;
     background: #F2F6F8;
     border: 1px solid #E4EAED;
@@ -232,8 +245,8 @@ body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .page_links a {
     text-decoration: none;
 }
 
-body > div:nth-last-of-type(3) td.nav > span.gensmall,
-body > div:nth-last-of-type(3) span.nav[style*="white-space:nowrap"] {
+body td.nav > span.gensmall,
+body span.nav[style*="white-space:nowrap"] {
     align-items: center;
     display: flex !important;
     flex-wrap: wrap;
@@ -242,14 +255,14 @@ body > div:nth-last-of-type(3) span.nav[style*="white-space:nowrap"] {
     white-space: normal !important;
 }
 
-body > div:nth-last-of-type(3) td.nav > span.gensmall > b {
+body td.nav > span.gensmall > b {
     align-items: center;
     display: flex;
     flex-wrap: wrap;
     gap: 2px;
 }
 
-body > div:nth-last-of-type(3) .nav a[href*="start="] {
+body .nav a[href*="start="] {
     align-items: center;
     background: #F2F6F8;
     border: 1px solid #E4EAED;
@@ -263,7 +276,7 @@ body > div:nth-last-of-type(3) .nav a[href*="start="] {
 }
 
 /* Keep the legacy header artwork out of the action row and reserve its height. */
-body > div:nth-last-of-type(3) .forumline > tbody > tr:first-child {
+body .forumline > tbody > tr:first-child {
     background: transparent !important;
     box-sizing: border-box;
     display: block !important;
@@ -272,7 +285,7 @@ body > div:nth-last-of-type(3) .forumline > tbody > tr:first-child {
     padding: 4px 0 8px !important;
 }
 
-body > div:nth-last-of-type(3) .forumline > tbody > tr:first-child > th.thCornerL {
+body .forumline > tbody > tr:first-child > th.thCornerL {
     background: transparent !important;
     background-image: none !important;
     box-sizing: border-box;
@@ -284,14 +297,14 @@ body > div:nth-last-of-type(3) .forumline > tbody > tr:first-child > th.thCorner
     width: 100% !important;
 }
 
-body > div:nth-last-of-type(3) .forumline > tbody > tr:first-child .head_container {
+body .forumline > tbody > tr:first-child .head_container {
     height: 44px;
     min-height: 44px;
     position: static !important;
     width: 100%;
 }
 
-body > div:nth-last-of-type(3) .forumline > tbody > tr:first-child .head_content {
+body .forumline > tbody > tr:first-child .head_content {
     align-items: center;
     display: flex;
     height: 44px;
@@ -301,7 +314,7 @@ body > div:nth-last-of-type(3) .forumline > tbody > tr:first-child .head_content
     width: 100%;
 }
 
-body > div:nth-last-of-type(3) .forumline tr:first-child .menubutton {
+body .forumline tr:first-child .menubutton {
     align-items: center;
     background: #176D99 !important;
     background-image: none !important;
@@ -324,11 +337,11 @@ body > div:nth-last-of-type(3) .forumline tr:first-child .menubutton {
     white-space: nowrap !important;
 }
 
-body > div:nth-last-of-type(3) .forumline > tbody > tr:first-child .head_pic {
+body .forumline > tbody > tr:first-child .head_pic {
     display: none !important;
 }
 
-body > div:nth-last-of-type(3) .forumline > tbody > tr:first-child .head_content > a {
+body .forumline > tbody > tr:first-child .head_content > a {
     align-items: center;
     display: inline-flex;
     flex: 0 0 auto;
@@ -339,7 +352,7 @@ body > div:nth-last-of-type(3) .forumline > tbody > tr:first-child .head_content
 }
 
 /* Keep the type badge on its own short line so titles can use the full card width. */
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-heading {
+body .forumline .snowmobile-topic-heading {
     align-items: stretch !important;
     display: flex !important;
     flex-direction: column;
@@ -347,15 +360,15 @@ body > div:nth-last-of-type(3) .forumline .snowmobile-topic-heading {
     width: 100%;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-heading > .topic_type_alert,
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-heading > .topic_type_sticky {
+body .forumline .snowmobile-topic-heading > .topic_type_alert,
+body .forumline .snowmobile-topic-heading > .topic_type_sticky {
     align-self: flex-start;
     margin: 0 0 2px !important;
     min-height: 20px;
     padding: 0 7px;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-heading > a.topictitle {
+body .forumline .snowmobile-topic-heading > a.topictitle {
     align-items: center;
     flex: 0 0 auto;
     line-height: 1.25;
@@ -364,7 +377,7 @@ body > div:nth-last-of-type(3) .forumline .snowmobile-topic-heading > a.topictit
 }
 
 /* Simplify the topic-page row while retaining 44px hit areas around small pills. */
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .snowmobile-topic-page-strip {
+body .forumline .snowmobile-topic-row .snowmobile-topic-page-strip {
     align-items: center;
     background: transparent !important;
     border: 0 !important;
@@ -380,15 +393,15 @@ body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .snowmobile-topi
     width: 100%;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-page-strip::-webkit-scrollbar {
+body .forumline .snowmobile-topic-page-strip::-webkit-scrollbar {
     display: none;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-page-strip:empty {
+body .forumline .snowmobile-topic-page-strip:empty {
     display: none !important;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-page-strip > .snowmobile-page-link {
+body .forumline .snowmobile-topic-page-strip > .snowmobile-page-link {
     align-items: center;
     background: transparent !important;
     border: 0 !important;
@@ -404,7 +417,7 @@ body > div:nth-last-of-type(3) .forumline .snowmobile-topic-page-strip > .snowmo
     text-decoration: none;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-page-strip > .snowmobile-page-link > span {
+body .forumline .snowmobile-topic-page-strip > .snowmobile-page-link > span {
     align-items: center;
     background: #F2F6F8;
     border: 1px solid #E4EAED;
@@ -421,7 +434,7 @@ body > div:nth-last-of-type(3) .forumline .snowmobile-topic-page-strip > .snowmo
     position: relative;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-page-strip .page_num {
+body .forumline .snowmobile-topic-page-strip .page_num {
     align-items: center;
     background: transparent !important;
     color: #536A78 !important;
@@ -434,17 +447,17 @@ body > div:nth-last-of-type(3) .forumline .snowmobile-topic-page-strip .page_num
     position: static !important;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-page-strip .snowmobile-page-ellipsis {
+body .forumline .snowmobile-topic-page-strip .snowmobile-page-ellipsis {
     color: #87939B;
     font-size: 12px;
     padding: 0 2px;
 }
 
 /* Remove the legacy "Page" label and commas; emphasize the current page. */
-body > div:nth-last-of-type(3) .snowmobile-page-strip {
+body .snowmobile-page-strip {
     align-items: center;
     display: flex !important;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     gap: 0;
     justify-content: flex-end;
     margin: 0;
@@ -454,34 +467,34 @@ body > div:nth-last-of-type(3) .snowmobile-page-strip {
     width: 100%;
 }
 
-body > div:nth-last-of-type(3) .snowmobile-page-strip > .snowmobile-page-current,
-body > div:nth-last-of-type(3) .snowmobile-page-strip > .snowmobile-page-link {
+body .snowmobile-page-strip > .snowmobile-page-current,
+body .snowmobile-page-strip > .snowmobile-page-link {
     align-items: center;
     box-sizing: border-box;
     display: inline-flex;
-    flex: 0 0 44px;
+    flex: 0 0 36px;
     height: 44px;
     justify-content: center;
     min-height: 44px;
-    min-width: 44px;
+    min-width: 36px;
     position: relative;
     text-decoration: none;
 }
 
-body > div:nth-last-of-type(3) .snowmobile-page-strip > .snowmobile-page-current {
+body .snowmobile-page-strip > .snowmobile-page-current {
     color: #fff;
     font-size: 12px;
     font-weight: 700;
 }
 
-body > div:nth-last-of-type(3) .snowmobile-page-strip > .snowmobile-page-current > span {
+body .snowmobile-page-strip > .snowmobile-page-current > span {
     color: #fff;
     position: relative;
     z-index: 1;
 }
 
-body > div:nth-last-of-type(3) .snowmobile-page-strip > .snowmobile-page-current::before,
-body > div:nth-last-of-type(3) .snowmobile-page-strip > .snowmobile-page-link::before {
+body .snowmobile-page-strip > .snowmobile-page-current::before,
+body .snowmobile-page-strip > .snowmobile-page-link::before {
     border: 1px solid #DFE6EA;
     border-radius: 8px;
     content: "";
@@ -490,45 +503,45 @@ body > div:nth-last-of-type(3) .snowmobile-page-strip > .snowmobile-page-link::b
     z-index: 0;
 }
 
-body > div:nth-last-of-type(3) .snowmobile-page-strip > .snowmobile-page-current::before {
+body .snowmobile-page-strip > .snowmobile-page-current::before {
     background: #176D99;
     border-color: #176D99;
 }
 
-body > div:nth-last-of-type(3) .snowmobile-page-strip > .snowmobile-page-link::before {
+body .snowmobile-page-strip > .snowmobile-page-link::before {
     background: #fff;
 }
 
-body > div:nth-last-of-type(3) .snowmobile-page-strip > .snowmobile-page-link > span {
+body .snowmobile-page-strip > .snowmobile-page-link > span {
     color: #075A83;
     font-size: 12px;
     position: relative;
     z-index: 1;
 }
 
-body > div:nth-last-of-type(3) .snowmobile-page-strip > .snowmobile-page-ellipsis {
+body .snowmobile-page-strip > .snowmobile-page-ellipsis {
     color: #87939B;
     font-size: 12px;
     padding: 0 1px;
 }
 
 /* Explicit new/unread markers get the stronger accent; read topics stay quiet. */
-body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-row.snowmobile-topic-unread {
+body .forumline tr.snowmobile-topic-row.snowmobile-topic-unread {
     background: #FBFDFF;
     border-left: 4px solid #176D99 !important;
 }
 
-body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-row.snowmobile-topic-alt.snowmobile-topic-unread,
-body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-row.snowmobile-topic-alt.snowmobile-topic-unread > td {
+body .forumline tr.snowmobile-topic-row.snowmobile-topic-alt.snowmobile-topic-unread,
+body .forumline tr.snowmobile-topic-row.snowmobile-topic-alt.snowmobile-topic-unread > td {
     background: #F0F8FC !important;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-unread .snowmobile-topic-heading > a.topictitle {
+body .forumline .snowmobile-topic-unread .snowmobile-topic-heading > a.topictitle {
     color: #064D72;
     font-weight: 750;
 }
 
-body > div:nth-last-of-type(3) .forumline .snowmobile-topic-unread .snowmobile-topic-heading > a.topictitle::before {
+body .forumline .snowmobile-topic-unread .snowmobile-topic-heading > a.topictitle::before {
     background: #176D99;
     border-radius: 50%;
     content: "";
@@ -538,7 +551,7 @@ body > div:nth-last-of-type(3) .forumline .snowmobile-topic-unread .snowmobile-t
 }
 
 /* Logged-in action: keep mark-read obvious and easy to tap without dominating. */
-body > div:nth-last-of-type(3) a[href*="mark=topics"] {
+body a[href*="mark=topics"] {
     align-items: center;
     background: #fff;
     border: 1px solid #DCE5E9;
@@ -559,86 +572,104 @@ html[data-snowmobile-theme="dark"] body {
     color: var(--sm-text) !important;
 }
 
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-row,
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-row > td {
+html[data-snowmobile-theme="dark"] body .forumline tr.snowmobile-topic-row,
+html[data-snowmobile-theme="dark"] body .forumline tr.snowmobile-topic-row > td {
     background: var(--sm-surface) !important;
     border-color: var(--sm-border) !important;
     color: var(--sm-text) !important;
 }
 
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-row.snowmobile-topic-alt,
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-row.snowmobile-topic-alt > td {
+html[data-snowmobile-theme="dark"] body .forumline tr.snowmobile-topic-row.snowmobile-topic-alt,
+html[data-snowmobile-theme="dark"] body .forumline tr.snowmobile-topic-row.snowmobile-topic-alt > td {
     background: var(--sm-surface-alt) !important;
 }
 
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .topictitle > a,
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline .snowmobile-topic-unread .snowmobile-topic-heading > a.topictitle {
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .topictitle > a,
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-unread .snowmobile-topic-heading > a.topictitle {
     color: var(--sm-link) !important;
 }
 
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .snowmobile-topic-heading > a.topictitle,
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline .snowmobile-topic-unread .snowmobile-topic-heading > a.topictitle {
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .snowmobile-topic-heading > a.topictitle,
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-unread .snowmobile-topic-heading > a.topictitle {
     color: var(--sm-link) !important;
 }
 
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline a.topictitle {
+html[data-snowmobile-theme="dark"] body .forumline a.topictitle {
     color: var(--sm-link) !important;
 }
 
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .snowmobile-topic-meta,
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .snowmobile-topic-author,
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .snowmobile-page-strip {
+html[data-snowmobile-theme="dark"] body .forumline .forumlink {
+    color: var(--sm-link) !important;
+}
+
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .snowmobile-topic-meta,
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .snowmobile-topic-author,
+html[data-snowmobile-theme="dark"] body .snowmobile-page-strip {
     color: var(--sm-muted) !important;
 }
 
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .snowmobile-latest-post,
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .page_links a,
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline .snowmobile-topic-page-strip > .snowmobile-page-link > span,
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .snowmobile-page-strip > .snowmobile-page-link::before,
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline .snowmobile-topic-page-strip > .snowmobile-page-link > span {
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .snowmobile-latest-post,
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .page_links a,
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-page-strip > .snowmobile-page-link > span,
+html[data-snowmobile-theme="dark"] body .snowmobile-page-strip > .snowmobile-page-link::before,
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-page-strip > .snowmobile-page-link > span {
     background: var(--sm-control) !important;
     border-color: var(--sm-border) !important;
     color: var(--sm-link) !important;
 }
 
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .snowmobile-topic-page-strip .page_num,
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .snowmobile-topic-page-strip > .snowmobile-page-link > span {
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .snowmobile-latest-post {
+    background: transparent !important;
+    border: 0 !important;
+}
+
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .snowmobile-latest-post::before {
+    background: var(--sm-link);
+}
+
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .snowmobile-latest-post::after {
+    background: var(--sm-control);
+    border-color: var(--sm-border);
+}
+
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .snowmobile-topic-page-strip .page_num,
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .snowmobile-topic-page-strip > .snowmobile-page-link > span {
     color: var(--sm-link) !important;
 }
 
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .topic_type_alert {
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .topic_type_alert {
     background: #49391f;
     color: #f4d28d;
 }
 
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline .snowmobile-topic-row .topic_type_sticky {
+html[data-snowmobile-theme="dark"] body .forumline .snowmobile-topic-row .topic_type_sticky {
     background: #2d3852;
     color: #c1cafa;
 }
 
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-unread,
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-alt.snowmobile-topic-unread,
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline tr.snowmobile-topic-alt.snowmobile-topic-unread > td {
+html[data-snowmobile-theme="dark"] body .forumline tr.snowmobile-topic-unread,
+html[data-snowmobile-theme="dark"] body .forumline tr.snowmobile-topic-alt.snowmobile-topic-unread,
+html[data-snowmobile-theme="dark"] body .forumline tr.snowmobile-topic-alt.snowmobile-topic-unread > td {
     background: #1c2d38 !important;
 }
 
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .nav a[href*="start="],
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .snowmobile-page-strip > .snowmobile-page-link::before,
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) a[href*="mark=topics"] {
+html[data-snowmobile-theme="dark"] body .nav a[href*="start="],
+html[data-snowmobile-theme="dark"] body .snowmobile-page-strip > .snowmobile-page-link::before,
+html[data-snowmobile-theme="dark"] body a[href*="mark=topics"] {
     background: var(--sm-surface) !important;
     border-color: var(--sm-border) !important;
     color: var(--sm-link) !important;
 }
 
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .snowmobile-page-strip > .snowmobile-page-link > span {
+html[data-snowmobile-theme="dark"] body .snowmobile-page-strip > .snowmobile-page-link > span {
     color: var(--sm-link) !important;
 }
 
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) a[href*="mark=topics"] {
+html[data-snowmobile-theme="dark"] body a[href*="mark=topics"] {
     background: var(--sm-control) !important;
 }
 
-html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) .forumline tr:first-child .menubutton {
+html[data-snowmobile-theme="dark"] body .forumline tr:first-child .menubutton {
     background: #176d99 !important;
     border-color: #176d99 !important;
     color: #fff !important;

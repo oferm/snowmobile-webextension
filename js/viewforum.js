@@ -84,7 +84,7 @@
 
   function enhancePagination() {
     document.querySelectorAll(
-      'body > div:nth-last-of-type(3) td.nav > span.gensmall, body > div:nth-last-of-type(3) span.nav[style*="white-space:nowrap"]',
+      'body td.nav > span.gensmall, body span.nav[style*="white-space:nowrap"]',
     ).forEach((strip) => {
       const items = [];
       strip.childNodes.forEach((node) => appendPageItem(items, node));
@@ -138,7 +138,7 @@
 
   function enhanceTopics() {
     let topicIndex = 0;
-    document.querySelectorAll("body > div:nth-last-of-type(3) .forumline tr").forEach((row) => {
+    document.querySelectorAll("body .forumline tr").forEach((row) => {
       const cells = row.querySelectorAll(":scope > td");
       if (cells.length < 3 || row.classList.contains("snowmobile-topic-row")) return;
 

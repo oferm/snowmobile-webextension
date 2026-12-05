@@ -9,4 +9,4 @@
 - [x] Header: show the snowheads logo at top left; tapping it goes back to snowheads.com.
 - [x] Header: search should let me type the search string first, then take me to Google searching snowheads.com.
 - [x] Style the ski-forum/ page similarly as we have done with the others.
-- [ ] Style ski-forum/viewforum.php (e.g. viewforum.php?f=2) similarly as we have done with the others.
+- [x] Style ski-forum/viewforum.php (e.g. viewforum.php?f=2) similarly as we have done with the others.
