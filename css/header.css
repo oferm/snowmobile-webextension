@@ -279,12 +279,13 @@
     .snowmobile-search-go::before {
         border: 2px solid #fff;
         border-radius: 50%;
+        box-sizing: border-box;
         content: "";
-        height: 11px;
-        left: calc(50% - 2px);
+        height: 14px;
+        left: calc(50% - 8px);
         position: absolute;
-        top: calc(50% - 2px);
-        width: 11px;
+        top: calc(50% - 8px);
+        width: 14px;
     }
 
     .snowmobile-search-go::after {
@@ -292,9 +293,10 @@
         border-radius: 2px;
         content: "";
         height: 2px;
-        left: calc(50% + 5px);
+        left: calc(50% + 3px);
         position: absolute;
-        top: calc(50% + 5px);
+        top: calc(50% + 4px);
+        transform-origin: left center;
         transform: rotate(45deg);
         width: 7px;
     }
