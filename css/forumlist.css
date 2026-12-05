@@ -1,14 +1,6 @@
 /* CSS for ski-forum/index.php */
 /* regex: http:\/\/(www\.)?snowheads.com\/ski-forum\/(index.php(\?.*)?)? */
-body > div:nth-last-of-type(3) table table tr:first-child {
-	display: none;
-}
-
-body > div:nth-last-of-type(3) table table tr td:nth-child(n+3) {
-	display: none;
-}
-
-body > div:nth-last-of-type(3) table table tr td {
+#pagebody table table tr td {
     border-radius: 0 !important;
 }
 
@@ -87,7 +79,7 @@ table .forum_block h2 marquee {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
     }
 
-    body > div:nth-last-of-type(3) table table {
+    #pagebody table table {
         background: transparent !important;
         border-collapse: separate;
         border-spacing: 0;
@@ -96,13 +88,48 @@ table .forum_block h2 marquee {
         width: 100% !important;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td[background*="MountainRange.jpg"]) > td {
+    #pagebody table table tr:has(> th) {
+        display: block;
+    }
+
+    #pagebody table table tr:has(> th) > th:first-child {
+        background: #fff !important;
+        border: 0 !important;
+        box-sizing: border-box;
+        color: #59636f !important;
+        display: block;
+        font-size: 12px;
+        height: auto !important;
+        line-height: 1.45;
+        padding: 10px 12px !important;
+        text-align: left;
+        white-space: normal;
+        width: 100%;
+    }
+
+    #pagebody table table tr:has(> th) > th:first-child > div {
+        display: block !important;
+        float: none !important;
+        margin: 0 !important;
+    }
+
+    #pagebody table table tr:has(> th) > th:first-child .genmedB {
+        background: transparent !important;
+        color: #59636f !important;
+        font-weight: 500;
+    }
+
+    #pagebody table table tr:has(> th) > th:not(:first-child) {
+        display: none !important;
+    }
+
+    #pagebody table table tr:has(> td[background*="MountainRange.jpg"]) > td {
         background-color: #176d99 !important;
         background-image: linear-gradient(110deg, rgba(18, 66, 96, .92), rgba(23, 109, 153, .76)), url("/ski-forum/templates/subSilver/images/MountainRange.jpg") !important;
         background-position: center, center 48%;
         background-size: cover;
         border: 0 !important;
-        border-radius: 0 !important;
+        border-radius: 8px 8px 0 0 !important;
         box-sizing: border-box;
         height: auto !important;
         padding: 7px 12px !important;
@@ -121,27 +148,33 @@ table .forum_block h2 marquee {
         text-transform: uppercase;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) {
+    #pagebody .ycattitle {
+        color: #fff !important;
+    }
+
+    #pagebody table table tr:has(> td > .forum_block) {
         background: #fff;
-        border-bottom: 1px solid #e3e8ed;
+        border: 1px solid #e3e8ed;
+        border-radius: 12px;
         box-sizing: border-box;
         display: grid;
-        grid-template-columns: 104px minmax(0, 1fr);
-        margin: 0;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        margin: 0 0 8px;
+        overflow: hidden;
         width: 100%;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block):nth-of-type(even) {
+    #pagebody table table tr:has(> td > .forum_block):nth-of-type(even) {
         background: #eef3f7;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block):nth-of-type(even) > td,
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block):nth-of-type(even) > td:nth-child(2) .forum_block,
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block):nth-of-type(even) > td:nth-child(2) .forum_block:hover {
+    #pagebody table table tr:has(> td > .forum_block):nth-of-type(even) > td,
+    #pagebody table table tr:has(> td > .forum_block):nth-of-type(even) > td:nth-child(2) .forum_block,
+    #pagebody table table tr:has(> td > .forum_block):nth-of-type(even) > td:nth-child(2) .forum_block:hover {
         background: #eef3f7 !important;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td {
+    #pagebody table table tr:has(> td > .forum_block) > td {
         background: #fff !important;
         border: 0 !important;
         box-sizing: border-box;
@@ -151,12 +184,13 @@ table .forum_block h2 marquee {
         width: auto !important;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:first-child {
+    #pagebody table table tr:has(> td > .forum_block) > td:first-child {
         display: none !important;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(2) {
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(2) {
         grid-column: 1 / -1;
+        grid-row: 1;
         padding: 0 !important;
     }
 
@@ -198,8 +232,8 @@ table .forum_block h2 marquee {
         -webkit-line-clamp: 3;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(3),
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(4) {
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(3),
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4) {
         align-items: center;
         background: #f7f9fb !important;
         border-top: 1px solid #edf0f3 !important;
@@ -209,9 +243,10 @@ table .forum_block h2 marquee {
         line-height: 1.3;
         min-height: 42px;
         padding: 4px 10px !important;
+        grid-row: 2;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(3) {
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(3) {
         border-radius: 0 0 0 10px;
         align-content: center;
         column-gap: 4px;
@@ -221,7 +256,7 @@ table .forum_block h2 marquee {
         justify-content: start;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(3)::before {
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(3)::before {
         color: #8995a2;
         content: "Topics";
         font-size: 9px;
@@ -230,7 +265,7 @@ table .forum_block h2 marquee {
         grid-row: 1;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(3)::after {
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(3)::after {
         color: #8995a2;
         content: "Posts";
         font-size: 9px;
@@ -238,7 +273,7 @@ table .forum_block h2 marquee {
         grid-row: 2;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(3) .gensmall {
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(3) .gensmall {
         color: #59636f;
         grid-column: 2;
         grid-row: 1 / span 2;
@@ -247,12 +282,12 @@ table .forum_block h2 marquee {
         white-space: nowrap;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(3) br {
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(3) br {
         display: inline;
         line-height: normal;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(4) {
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4) {
         border-radius: 0 0 10px 0;
         justify-content: flex-end;
         min-width: 0;
@@ -261,7 +296,7 @@ table .forum_block h2 marquee {
         white-space: nowrap;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(4)::before {
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4)::before {
         color: #8995a2;
         content: "Last post";
         flex: 0 0 auto;
@@ -269,7 +304,7 @@ table .forum_block h2 marquee {
         margin-right: 6px;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall {
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall {
         align-items: center;
         color: #59636f;
         display: flex;
@@ -280,24 +315,48 @@ table .forum_block h2 marquee {
         white-space: nowrap;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > br {
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > br {
         display: none;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > a:has(> img[alt="View latest post"]) {
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > a:has(> img[alt="View latest post"]) {
         align-items: center;
-        background: #eaf3f8;
-        border-radius: 10px;
+        background: transparent;
+        border-radius: 0;
         display: inline-flex;
         flex: 0 0 44px;
         height: 44px;
         justify-content: center;
         margin-left: auto;
         order: 2;
+        position: relative;
         width: 44px;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > a[href*="profile.php"] {
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > a:has(> img[alt="View latest post"])::after {
+        background: #eaf3f8;
+        border-radius: 7px;
+        content: "";
+        inset: 6px;
+        position: absolute;
+    }
+
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > a:has(> img[alt="View latest post"]) img {
+        display: none;
+    }
+
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > a:has(> img[alt="View latest post"])::before {
+        -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 5 6 6 6-6M6 12l6 6 6-6' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+        background: #176d99;
+        content: "";
+        height: 18px;
+        mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 5 6 6 6-6M6 12l6 6 6-6' fill='none' stroke='white' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+        position: relative;
+        width: 18px;
+        z-index: 1;
+    }
+
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > a[href*="profile.php"] {
         color: #006699 !important;
         flex: 0 1 auto;
         max-width: 76px;
@@ -308,7 +367,7 @@ table .forum_block h2 marquee {
         white-space: nowrap;
     }
 
-    body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(4) img {
+    #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4) img {
         height: 13px;
         margin: 0;
         width: 13px;
@@ -582,13 +641,27 @@ table .forum_block h2 marquee {
 }
 
 @media (max-width: 700px) {
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> th) > th:first-child {
+        background: var(--sm-surface) !important;
+        color: var(--sm-muted) !important;
+    }
+
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> th) > th:first-child .genmedB {
+        background: transparent !important;
+        color: var(--sm-muted) !important;
+    }
+
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> th) > th:first-child a {
+        color: var(--sm-link) !important;
+    }
+
     html[data-snowmobile-theme="dark"] body {
         background: var(--sm-page) !important;
         color: var(--sm-text) !important;
     }
 
-    html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block),
-    html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td,
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> td > .forum_block),
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> td > .forum_block) > td,
     html[data-snowmobile-theme="dark"] table .forum_block,
     html[data-snowmobile-theme="dark"] table .forum_block:hover {
         background: var(--sm-surface) !important;
@@ -596,46 +669,47 @@ table .forum_block h2 marquee {
         color: var(--sm-text) !important;
     }
 
-    html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block):nth-of-type(even),
-    html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block):nth-of-type(even) > td,
-    html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block):nth-of-type(even) > td:nth-child(2) .forum_block,
-    html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block):nth-of-type(even) > td:nth-child(2) .forum_block:hover {
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> td > .forum_block):nth-of-type(even),
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> td > .forum_block):nth-of-type(even) > td,
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> td > .forum_block):nth-of-type(even) > td:nth-child(2) .forum_block,
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> td > .forum_block):nth-of-type(even) > td:nth-child(2) .forum_block:hover {
         background: var(--sm-surface-alt) !important;
     }
 
     html[data-snowmobile-theme="dark"] table .forum_block .forumlink,
     html[data-snowmobile-theme="dark"] table .forum_block h1 a,
-    html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > a[href*="profile.php"] {
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > a[href*="profile.php"] {
         color: var(--sm-link) !important;
     }
 
-    html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > a:has(> img[alt="View latest post"]) img {
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > a:has(> img[alt="View latest post"]) img {
         display: none;
     }
 
-    html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > a:has(> img[alt="View latest post"]) {
-        background: var(--sm-control);
-        border: 1px solid var(--sm-border);
-        position: relative;
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > a:has(> img[alt="View latest post"]) {
+        background: transparent;
+        border: 0;
     }
 
-    html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > a:has(> img[alt="View latest post"])::before {
-        color: var(--sm-link);
-        content: "↘";
-        font-size: 20px;
-        line-height: 1;
-        position: static;
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > a:has(> img[alt="View latest post"])::after {
+        background: var(--sm-control);
+        border: 1px solid var(--sm-border);
+        inset: 6px;
+    }
+
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4) .gensmall > a:has(> img[alt="View latest post"])::before {
+        background: var(--sm-link);
     }
 
     html[data-snowmobile-theme="dark"] table .forum_block .fdesc,
-    html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(3),
-    html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(4),
-    html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) .gensmall {
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> td > .forum_block) > td:nth-child(3),
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4),
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> td > .forum_block) .gensmall {
         color: var(--sm-muted) !important;
     }
 
-    html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(3),
-    html[data-snowmobile-theme="dark"] body > div:nth-last-of-type(3) table table tr:has(> td > .forum_block) > td:nth-child(4) {
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> td > .forum_block) > td:nth-child(3),
+    html[data-snowmobile-theme="dark"] #pagebody table table tr:has(> td > .forum_block) > td:nth-child(4) {
         background: var(--sm-surface-soft) !important;
         border-color: var(--sm-border) !important;
     }
